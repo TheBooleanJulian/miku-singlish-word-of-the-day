@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Miku's Singlish Word of the Day: A Telegram bot that posts a daily Singlish word at 6am SGT, paired with real Singapore news — all voiced by Hatsune Miku" width="100%"></p>
+
 <div align="center">
 
 # Miku's Singlish Word of the Day
@@ -165,14 +167,14 @@ Don't hand-edit `wiktionary_words.json`. Fix the word in `singlish_words.py` ins
 - **2026-04-16** — Expanded word bank to 412 words with live AI-generated examples
 - **2026-04-15** — Initial release: Miku's Singlish Word of the Day bot
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
-
-**Exception: `wiktionary_words.json`** is not covered by either licence above. Its definitions are adapted from [Wiktionary](https://en.wiktionary.org/) by Wiktionary contributors and remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): reuse them with attribution and under the same licence. The commercial licence cannot grant other terms for this file; a commercial licensee who needs that would have to drop it (the bot runs fine on the curated list alone).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
