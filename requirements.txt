@@ -1,6 +1,6 @@
 python-telegram-bot==21.10
-google-genai>=1.0.0
+google-genai==3.7.0
 apscheduler==3.10.4
-Pillow>=10.0.0
-pytz>=2024.1
+Pillow==13.0.0
+pytz==2026.6
 git+https://github.com/TheBooleanJulian/thebooleanjulian-bot-core.git@main
