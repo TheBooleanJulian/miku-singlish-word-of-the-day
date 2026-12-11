@@ -35,3 +35,5 @@ Thumbs.db
 # Node / Cloudflare
 node_modules/
 .wrangler/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
