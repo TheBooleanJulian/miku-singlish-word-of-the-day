@@ -22,7 +22,7 @@
     "BOT_NAME": "miku-singlish",
     "ALLOW_NSFW": "0"
   },
-  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "f69844fb57194500a391f9c5be089e82" }],
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "4d9f31f64bdb461b8ad5a74c64b1cba1" }],
   // The broadcast calls itself once per 20 chats so each batch gets its own subrequest budget.
   "services": [
     { "binding": "SELF", "service": "miku-singlish" },
