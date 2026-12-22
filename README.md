@@ -47,7 +47,11 @@ Every day at 6am SGT, the bot deterministically picks a Singlish word from a 1,2
 
 ## Screenshots
 
-The generated card design uses the Migu figure in `assets/sgmigu.png` (and `assets/migu.png`) on a dark teal card. _A sample rendered card image is coming soon — none is checked into the repo yet._
+The Telegram chat itself is not shown here.
+
+![Status page with today's word, word count, commands and schedule](docs/screenshots/status.png)
+
+The generated card design uses the Migu figure in `assets/sgmigu.png` (and `assets/migu.png`) on a dark teal card.
 
 ## Quick Start
 
